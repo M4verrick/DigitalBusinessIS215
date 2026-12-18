@@ -34,3 +34,13 @@ yarn-error.*
 
 # typescript
 *.tsbuildinfo
+
+# local config
+.env
+public/mediapipe/
+.env.*
+!.env.example
+*.keystore
+coverage/
+playwright-report/
+test-results/

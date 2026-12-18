@@ -1,47 +1,37 @@
 {
   "expo": {
-    "name": "KIMAGE",
-    "slug": "KIMAGE",
-    "version": "1.0.0",
-    "orientation": "portrait",
+    "name": "Mirrorline",
+    "slug": "mirrorline-salon",
+    "version": "2.0.0",
+    "orientation": "default",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#ECEEF1"
     },
     "ios": {
       "supportsTablet": true,
+      "bundleIdentifier": "com.example.mirrorline",
       "infoPlist": {
-        "NSCameraUsageDescription": "Allow KIMAGE to access your camera.",
         "ITSAppUsesNonExemptEncryption": false
-      },
-      "bundleIdentifier": "com.anonymous.KIMAGE"
+      }
     },
     "android": {
+      "package": "com.example.mirrorline",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
-      },
-      "package": "com.anonymous.KIMAGE",
-      "permissions": [
-        "CAMERA",
-        "android.permission.CAMERA",
-        "android.permission.RECORD_AUDIO"
-      ]
+        "backgroundColor": "#ECEEF1"
+      }
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "name": "Mirrorline Hair Studio",
+      "themeColor": "#ECEEF1"
     },
     "plugins": [
-      "expo-camera"
-    ],
-    "extra": {
-      "eas": {
-        "projectId": "9121d5ee-e7d8-48e7-b5c0-6e0ad37bbfc3"
-      }
-    }
+      "expo-secure-store"
+    ]
   }
 }
